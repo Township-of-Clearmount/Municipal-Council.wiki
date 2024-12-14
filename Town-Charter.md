@@ -5,6 +5,9 @@
 
 ---
 
+> [!note]
+> This consolidation is published for convenience only.
+
 ## Preamble
 We, the People of the Township of Clearmount, adopt this Charter in order to secure the benefits of efficient self government and otherwise promote our common welfare. We do so to enable elected and appointed officers to meet the social, economic, and environmental needs of the People.
 
