@@ -1,7 +1,7 @@
 **BY-LAW HISTORY:** | By-law number | By-law date | View By-law
 --- | --- | --- | ---
-**Parent By-law** | 4 | 11 December 2024 | [B-4 Criminal Code](https://github.com/Township-of-Clearmount/Municipal-Council/blob/main/LEGISinfo/By-laws/B-4%20Criminal%20Code.md)
-**Amending By-laws:** | - | - | - |
+**Parent By-law** | 004 | 11 December 2024 | [B-4 Criminal Code](https://github.com/Township-of-Clearmount/Municipal-Council/blob/main/LEGISinfo/By-laws/B-4%20Criminal%20Code.md)
+**Amending By-laws:** | 008 | 14 December 2024 | [B-8 A By-law amending the Criminal Code](https://github.com/Township-of-Clearmount/Municipal-Council/blob/main/LEGISinfo/By-laws/B-8%20A%20By-law%20amending%20the%20Criminal%20Code.md) |
 
 ---
 > [!note]
@@ -35,7 +35,7 @@
 | 2.06 |         Unlawful detention        | Felony      | Keeping a person captive, without just cause or legal reason.                                                                                               | 7 sprockets \| 2.5 days  |
 | 2.07 |           Armed Robbery           | Felony      | Using the threat of deadly force, taking another persons property.                                                                                          | 7 sprockets \| 2.5 days  |
 | 2.08 |              Robbery              | Misdemeanor | Taking, without permission or lawful order, any property belonging to oneself.                                                                              | 5 sprockets \| 2 days    |
-| 2.09 |            Overhunting            | Felony      | Killing more than twelve animals within a full in-game day.                                                                                                 | 7 sprockets \| 2.5 days  |
+| ~~2.09~~ |            ~~Overhunting~~            | ~~Felony~~      | ~~Killing more than twelve animals within a full in-game day.~~                                                                                                 | ~~7 sprockets \| 2.5 days~~  |
 | 2.10 | Animal Cruelty                    | Misdemeanor | Not allowing at least two blocks of space per animal within an encasing containing more than 25 animals                                                     | 5 sprockets \| 2 days    |
 | 3.01 | Burglary                          | Misdemeanor | Entering a dwelling or restricted area in the commission of a crime.                                                                                        | 5 sprockets \| 2 days    |
 | 3.02 | Vandalism                         | Misdemeanor | Defacing public or private property, or the surroundings thereof.                                                                                           | 5 sprockets \| 2 days    |
