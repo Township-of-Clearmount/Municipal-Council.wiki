@@ -4,6 +4,8 @@
 **Amending By-laws:** | - | - | - |
 
 ---
+> [!note]
+> This consolidation is published for convenience only.
 
 | Section | Offence | Class | Definition | Maximum sentence (in-game time) | 
 |---|---|---|---|---|
@@ -38,3 +40,5 @@
 | 3.01 | Burglary                          | Misdemeanor | Entering a dwelling or restricted area in the commission of a crime.                                                                                        | 5 sprockets \| 2 days    |
 | 3.02 | Vandalism                         | Misdemeanor | Defacing public or private property, or the surroundings thereof.                                                                                           | 5 sprockets \| 2 days    |
 | 3.03 | Trespassing                       | Misdemeanor | Entering a marked restricted area without permission or legal grounds to do so.                                                                             | 5 sprockets \| 1 day     |
+
+---
