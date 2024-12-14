@@ -1,5 +1,3 @@
-# Criminal Code
-
 **BY-LAW HISTORY:** | By-law number | By-law date | View By-law
 --- | --- | --- | ---
 **Parent By-law** | 4 | 11 December 2024 | [B-4 Criminal Code](https://github.com/Township-of-Clearmount/Municipal-Council/blob/main/LEGISinfo/By-laws/B-4%20Criminal%20Code.md)
