@@ -1,7 +1,7 @@
 **BY-LAW HISTORY:** | By-law number | By-law date | View By-law
 --- | --- | --- | ---
 **Parent By-law** | 001 | 2 December 2024 | [B-1 Town Charter](https://github.com/Township-of-Clearmount/Municipal-Council/blob/main/LEGISinfo/By-laws/B-1%20Town%20Charter.md)
-**Amending By-laws:** | - | - | - |
+**Amending By-laws:** | 011 | 18 December 2024 | [B-11 A By-law to Amend the Town Charter](https://github.com/Township-of-Clearmount/Municipal-Council/blob/main/LEGISinfo/By-laws/B-11%20A%20By-law%20to%20Amend%20the%20Town%20Charter.md) |
 
 ---
 
@@ -76,7 +76,7 @@ All citizens of the township, resident in this township, are hereby declared cit
 ## Article III - Executive Branch
 
 ### Section 300 - The Office of the Mayor
-The Mayor is the head of the Township government, and is responsible for the passing or vetoing of ordinances passed by the Town's Council. The Mayor oversees the Town's Council’s meetings and is the Presiding Officer of the Town's Council. 
+The Mayor is the head of the Township government. The Mayor oversees the Town's Council’s meetings and is the Presiding Officer of the Town's Council. 
 
 #### Term Limits of the Mayor
 The Mayor’s term is for two (2) months, and therefore, elections for such a position must occur every two (2) months. The Mayor must not serve for more than two successive terms, and must not serve for more than three terms in each calendar year.
@@ -118,6 +118,9 @@ The Town's Council shall attempt to meet on a weekly basis to conduct the busine
 
 ### Section 404 - The Journal of Record
 A Journal of Record must be maintained by the Presiding Officer of the Town's Council, or any clerk delegated with the responsibility of doing so. The Journal of Record must document all Councilors in attendance and their votes on every item on the agenda.
+
+### Section 405 - Enactment
+A bill is enacted as a by-law and comes into force immediately after it is passed by Council, unless otherwise provided in the bill.
 
 ## Article V - Judicial Branch
 
