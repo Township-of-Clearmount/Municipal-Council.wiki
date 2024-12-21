@@ -2,6 +2,7 @@
 --- | --- | --- | ---
 **Parent By-law** | 004 | 11 December 2024 | [B-4 Criminal Code](https://github.com/Township-of-Clearmount/Municipal-Council/blob/main/LEGISinfo/By-laws/B-4%20Criminal%20Code.md)
 **Amending By-laws:** | 008 | 14 December 2024 | [B-8 A By-law amending the Criminal Code](https://github.com/Township-of-Clearmount/Municipal-Council/blob/main/LEGISinfo/By-laws/B-8%20A%20By-law%20amending%20the%20Criminal%20Code.md) |
+|| 014 | 20 December 2024 | [B-14 A By-law amending the Criminal Code](https://github.com/Township-of-Clearmount/Municipal-Council/blob/main/LEGISinfo/By-laws/B-14%20A%20By-law%20Amending%20the%20Criminal%20Code.md) |
 
 ---
 > [!note]
@@ -12,7 +13,7 @@
 | 1.01 |             Terrorism             | Felony      | Evoking terror in the general public by way of hostage taking, murder, destruction or other forms.                                                          | 1 week                 |
 | 1.02 |     Violating the Town Charter    | Misdemeanor | Any person who attempts to misconstrue or violate this Charter, for personal or mutual gain.                                                                | 2 crowns \| 2 weeks    |
 | 1.03 |     Rebellion or Insurrection     | Felony      | Any person who attempts to forcibly take over the government, with or without force.                                                                        | 1 week                 |
-| 1.04 |      Contempt of the Council      | Felony      | Being disobedient or disrespectful in a hall of legislature.                                                                                                | 9 sprockets \| 3 days    |
+| 1.04 |      Contempt of the Council      | Misdemeanor | Being disobedient or disrespectful in a hall of legislature.                                                                                                | 9 sprockets \| 3 days    |
 | 1.05 |         Contempt of court         | Felony      | Being disobedient or disrespectful in a court of law.                                                                                                       | 9 sprockets \| 3 days    |
 | 1.06 |   Destroying/Concealing evidence  | Felony      | Any person who willingly destroys or conceals evidence that will be presented as evidence on trial with the specific intent to prevent it from being shown. | 14 sprockets \| 3.5 days |
 | 1.07 |        Fleeing and eluding        | Felony      | Any person who willfully flees or attempts to flee from a peace officer.                                                                                    | 3 days                   |
