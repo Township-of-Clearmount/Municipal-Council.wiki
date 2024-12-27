@@ -2,6 +2,7 @@
 --- | --- | --- | ---
 **Parent By-law** | 001 | 2 December 2024 | [B-1 Town Charter](https://github.com/Township-of-Clearmount/Municipal-Council/blob/main/LEGISinfo/By-laws/B-1%20Town%20Charter.md)
 **Amending By-laws:** | 011 | 18 December 2024 | [B-11 A By-law to Amend the Town Charter](https://github.com/Township-of-Clearmount/Municipal-Council/blob/main/LEGISinfo/By-laws/B-11%20A%20By-law%20to%20Amend%20the%20Town%20Charter.md) |
+| | 020 | 26 December 2024 | [B-20 Amendment to the Charter](https://github.com/Township-of-Clearmount/Municipal-Council/blob/main/LEGISinfo/By-laws/B-20%20Amendment%20to%20the%20Charter.md) | 
 
 ---
 
@@ -93,8 +94,14 @@ The Clearmount Police Chief’s term is for two (2) months, and therefore, elect
 #### Recall of the Police Chief
 The Clearmount Police Chief serves at the pleasure of the people, and may be recalled with a vote of no confidence passed by the Town's Council for neglect of duties, incompetence, lack of fitness, or violating the Town Charter.
 
+<details>
+
+<summary>[Repealed, 2024-12-26, B-20]</summary>
+
 #### Section 305 - The Town Attorney
 The Clearmount Town Attorney is the officer responsible for the provision of legal services to the town government.
+
+</details>
 
 #### Term Limits of the Town Attorney
 The Town’s Attorney term is for two (2) months, and therefore, elections for such a position must occur every two (2) months. The Town Attorney must not serve for more than two successive terms, and must not serve for more than four terms in each calendar year.
@@ -128,7 +135,7 @@ A bill is enacted as a by-law and comes into force immediately after it is passe
 The Judicial Branch of the town is the Small Claims Court Of Clearmount.
 
 ### Section 501 - The Clearmount Small Claims Court
-The Court is composed of one Judge and one Chief Judge. The Chief Judge is nominated by the Mayor, with the advice and consent of the Town's Council. Judges may be appointed by the Mayor with the advice and consent of the Chief Judge.
+The Court is composed of one Judge and one Chief Judge. The Chief Judge is nominated by the Mayor, with the advice and consent of the Town's Council. Judges may be nominated by the Mayor with the advice and consent of the Town’s Council. The Chief Judge and Judge may be removed from the Court by a conviction by the Town’s Council with a two-thirds majority for crimes committed in office, and/or a vote of no confidence for neglect of duties, incompetence, lack of fitness, or violating the Town Charter.
 
 ### Section 502 - Duties of the Chief Judge
 The Chief Judge is responsible for the administrative management and the oversight of all cases in the Court.
@@ -139,10 +146,10 @@ The Court is responsible for the admission, regulation, and suspension of attorn
 ### Section 504 - Judicial Authorizations
 The Court has the authority to issue warrants for the arrest of individuals and for the search of property in accordance with law. Judges may set conditions for the execution of warrants, including time limitations and requirements for law enforcement to announce their presence, unless otherwise specified in the warrant. The Court must maintain a record of all warrants issued, including the nature of the warrant, the date of issuance, and the basis for probable cause.
 
-## Article VI - District Attorney
+## Article VI - Town Attorney
 
-### Section 600 - Functions of the District Attorney
-It is an essential function of the District Attorney to:
+### Section 600 - Functions of the Town Attorney
+It is an essential function of the Town Attorney to:
 <br>(a) Prosecute such offenses of the Town as they deem appropriate;
 <br>(b) Protect and safeguard the civil rights and other protections afforded to residents of the Town;
 <br>(c) Employ persons in aid of their functions and supervise litigation done by them, and organize their office’s components;
@@ -151,29 +158,40 @@ It is an essential function of the District Attorney to:
 <br>(f) Uphold and defend the Charter of Clearmount; and
 <br>(g) Take due care that the laws are faithfully executed by way of litigation, when appropriate.
 
-### Section 601 - Appointment and Authority of the Deputy District Attorney
-The District Attorney may appoint a Deputy District Attorney who is a career officer subordinate to the District Attorney. If the office of District Attorney is vacant, if they are incapacitated, or at any other time the District Attorney or the Council may deem necessary, the Deputy District Attorney may assume the duties of the District Attorney for a period of not longer than two weeks.
+### Section 601 - Appointment and Authority of the Deputy Town Attorney
+The Town Attorney may appoint a Deputy Town Attorney who is a career officer subordinate to the Town Attorney. If the office of Town Attorney is vacant, if they are incapacitated, or at any other time the Town Attorney or the Council may deem necessary, the Deputy Town Attorney may assume the duties of the Town Attorney for a period of not longer than two weeks.
 
 ### Section 602 - Legislative Proposals and Advisory Opinions
-The District Attorney may propose such ordinances or resolutions as they deem fit for consideration by the Council, and may similarly issue opinions on any pending ordinance or resolution.
+The Town Attorney may propose such ordinances or resolutions as they deem fit for consideration by the Council, and may similarly issue opinions on any pending ordinance or resolution.
 
-### Section 603 - Independence of the District Attorney's Office
-The Mayor must not attempt or to actually coerce, order, prohibit, interfere, or otherwise hinder the conduct of functions reserved solely to the District Attorney and their staff. The Mayor does not maintain any authority or supervision over the legal operations of the District Attorney’s Office.
+### Section 603 - Independence of the Town Attorney's Office
+The Mayor must not attempt or to actually coerce, order, prohibit, interfere, or otherwise hinder the conduct of functions reserved solely to the Town Attorney and their staff. The Mayor does not maintain any authority or supervision over the legal operations of the Town Attorney’s Office.
 
 ### Section 604 - Appointment of Investigative Officials
-The District Attorney may appoint such officials as they may deem necessary—
+The Town Attorney may appoint such officials as they may deem necessary—
 <br>(a) to detect and investigate criminal conduct or civil rights violations;
 <br>(b) to request warrants for the search or arrest of persons or property for those purposes.
 
 ### Section 605 - Delegation and Retention of Duties
-The District Attorney may delegate his or her their duties, functions, and authorities, as
+The Town Attorney may delegate his or her their duties, functions, and authorities, as
 may be required, to any of their employees.
 
 ### Section 606 - Exclusive Authority to Conduct Litigation
 No other person or agency is permitted to conduct litigation in the name of Clearmount or its people, unless by class action certified by a judge.
 
-### Section 607 - Intervention Rights of the District Attorney
-The District Attorney may intervene by right in any matter before any court which the Town or its people have interest in.
+### Section 607 - Intervention Rights of the Town Attorney
+The Town Attorney may intervene by right in any matter before any court which the Town or its people have interest in.
+
+### Section 608 - Appointment and Recall of the Town Attorney
+
+#### Term Limits of the Town Attorney
+
+The Town’s Attorney term is for two (2) months, and therefore, elections for such a position must occur every two (2) months. The Town Attorney must not serve for more than two successive terms, and must not serve for more than four terms in each calendar year.
+
+#### Recall of the Town Attorney 
+
+The Clearmount Town Attorney serves at the pleasure of the people, and may be recalled with a vote of no confidence passed by the Town's Council for neglect of duties, incompetence, lack of fitness, or violating the Town Charter.
+
 
 ## Article VII - Clearmount Police Department
 
